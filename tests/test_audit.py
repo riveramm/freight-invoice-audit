@@ -8,13 +8,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from audit import clean_carrier, clean_date, clean_money, find_exceptions  # noqa: E402
 
-QUOTES = pd.DataFrame([{"carrier": "Gator Express", "lane": "ORL-ATL",
+QUOTES = pd.DataFrame([{"carrier": "Carrier C", "lane": "ORL-ATL",
                         "quoted_linehaul": 600.0, "quoted_fuel_pct": 0.25}])
 APPROVALS = pd.DataFrame([{"shipment_id": "S1", "accessorial_type": "Liftgate", "approved_amount": 75.0}])
 
 
 def invoice(**overrides):
-    row = {"invoice_number": "I1", "shipment_id": "S1", "carrier": "Gator Express", "lane": "ORL-ATL",
+    row = {"invoice_number": "I1", "shipment_id": "S1", "carrier": "Carrier C", "lane": "ORL-ATL",
            "ship_date": pd.Timestamp("2026-09-01"), "linehaul": 600.0, "fuel_surcharge": 150.0,
            "accessorial_type": "", "accessorial_amount": 0.0, "invoice_total": 750.0}
     row.update(overrides)
@@ -32,9 +32,9 @@ def test_clean_money(raw, expected):
     assert clean_money(raw) == expected
 
 
-@pytest.mark.parametrize("raw", ["GATOR EXPRESS", "Gator Exp.", " gator express inc "])
+@pytest.mark.parametrize("raw", ["CARRIER C", "Carr. C", " carrier c inc ", "Carrier-C"])
 def test_clean_carrier_variants(raw):
-    assert clean_carrier(raw) == "Gator Express"
+    assert clean_carrier(raw) == "Carrier C"
 
 
 @pytest.mark.parametrize("raw", ["2026-09-01", "09/01/2026", "Sep 01 2026"])

@@ -19,10 +19,10 @@ OUT = Path(__file__).resolve().parent
 
 CARRIERS = {
     # clean name: messy spellings that appear on invoices
-    "Bluewater Freight": ["Bluewater Freight", "BLUEWATER FREIGHT", "bluewater freight inc", " Bluewater Frt "],
-    "Sunline Logistics": ["Sunline Logistics", "SUNLINE LOGISTICS LLC", "Sunline Logistics, LLC", "sunline"],
-    "Gator Express": ["Gator Express", "GATOR EXPRESS", "Gator Exp.", "gator express inc"],
-    "Palmetto Transport": ["Palmetto Transport", "PALMETTO TRANSPORT CO", "Palmetto Trans", "palmetto transport"],
+    "Carrier A": ["Carrier A", "CARRIER A", "carrier a inc", " Carrier-A "],
+    "Carrier B": ["Carrier B", "CARRIER B LLC", "Carrier B, LLC", "carr b"],
+    "Carrier C": ["Carrier C", "CARRIER C", "Carrier C.", "carrier c inc"],
+    "Carrier D": ["Carrier D", "CARRIER D CO", "Carr. D", "carrier d"],
 }
 
 LANES = {
@@ -33,8 +33,8 @@ LANES = {
     "ORL-NSH": 910.0,
 }
 
-FUEL_PCT = {"Bluewater Freight": 0.28, "Sunline Logistics": 0.30, "Gator Express": 0.27, "Palmetto Transport": 0.29}
-RATE_FACTOR = {"Bluewater Freight": 1.00, "Sunline Logistics": 1.04, "Gator Express": 0.97, "Palmetto Transport": 1.02}
+FUEL_PCT = {"Carrier A": 0.28, "Carrier B": 0.30, "Carrier C": 0.27, "Carrier D": 0.29}
+RATE_FACTOR = {"Carrier A": 1.00, "Carrier B": 1.04, "Carrier C": 0.97, "Carrier D": 1.02}
 ACCESSORIAL_TYPES = {"Liftgate": 75.0, "Detention": 150.0, "Residential": 95.0, "Inside delivery": 120.0}
 
 
@@ -73,7 +73,7 @@ def main() -> None:
         lane = rng.choice(list(LANES))
         q = quote_lookup[(carrier, lane)]
         ship_id = f"SH{10000 + i}"
-        inv_no = f"INV-{carrier[:3].upper()}-{5000 + i}"
+        inv_no = f"INV-{carrier[-1]}-{5000 + i}"
         ship_date = start + timedelta(days=rng.randint(0, 89))
 
         linehaul = q["quoted_linehaul"]

@@ -18,13 +18,8 @@ import pandas as pd
 # Amounts within this tolerance are treated as matching (rounding differences).
 TOLERANCE = 1.00
 
-# Messy carrier names mapped to one clean name. Matching is on a simplified key.
-CARRIER_ALIASES = {
-    "bluewater": "Bluewater Freight",
-    "sunline": "Sunline Logistics",
-    "gator": "Gator Express",
-    "palmetto": "Palmetto Transport",
-}
+# Messy carrier names ("CARRIER B LLC", "carr b", "Carr. D") all reduce to "Carrier <letter>".
+CARRIER_PATTERN = re.compile(r"\bcarr(?:ier)?\W*([a-z])\b")
 
 
 # ---------- cleaning ----------
@@ -37,11 +32,8 @@ def clean_money(value) -> float:
 
 
 def clean_carrier(name) -> str | None:
-    key = re.sub(r"[^a-z]", " ", str(name).lower()).split()
-    for word in key:
-        if word in CARRIER_ALIASES:
-            return CARRIER_ALIASES[word]
-    return None
+    match = CARRIER_PATTERN.search(str(name).lower())
+    return f"Carrier {match.group(1).upper()}" if match else None
 
 
 def clean_date(value) -> pd.Timestamp:

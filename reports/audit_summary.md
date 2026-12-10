@@ -21,7 +21,7 @@
 
 | Carrier | Count | Amount at risk |
 |---|---:|---:|
-| Bluewater Freight | 22 | $8,955.50 |
-| Sunline Logistics | 19 | $6,779.50 |
-| Palmetto Transport | 21 | $5,436.30 |
-| Gator Express | 27 | $4,419.79 |
+| Carrier A | 22 | $8,955.50 |
+| Carrier B | 19 | $6,779.50 |
+| Carrier D | 21 | $5,436.30 |
+| Carrier C | 27 | $4,419.79 |
