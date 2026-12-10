@@ -1,0 +1,90 @@
+invoice_number,shipment_id,carrier,lane,check,detail,amount_at_risk
+INV-BLU-5200,SH10200,Bluewater Freight,ORL-ATL,Duplicate invoice,Same invoice number billed again,1009.2
+INV-GAT-5258,SH10258,Gator Express,ORL-MIA,Duplicate invoice,Same invoice number billed again,715.59
+INV-PAL-5202,SH10202,Palmetto Transport,ORL-CLT,Duplicate invoice,Same invoice number billed again,1176.32
+INV-GAT-5091,SH10091,Gator Express,ORL-ATL,Duplicate invoice,Same invoice number billed again,888.42
+INV-BLU-5204,SH10204,Bluewater Freight,ORL-NSH,Duplicate invoice,Same invoice number billed again,1164.8
+INV-SUN-5146,SH10146,Sunline Logistics,ORL-DAL,Duplicate invoice,Same invoice number billed again,2156.18
+INV-BLU-5041,SH10041,Bluewater Freight,ORL-NSH,Duplicate invoice,Same invoice number billed again,1164.8
+INV-BLU-5168,SH10168,Bluewater Freight,ORL-NSH,Duplicate invoice,Same invoice number billed again,1284.8
+INV-PAL-5257,SH10257,Palmetto Transport,ORL-MIA,Duplicate invoice,Same invoice number billed again,684.22
+INV-SUN-5179,SH10179,Sunline Logistics,ORL-CLT,Duplicate invoice,Same invoice number billed again,1174.56
+INV-BLU-5032,SH10032,Bluewater Freight,ORL-DAL,Duplicate invoice,Same invoice number billed again,1856.0
+INV-SUN-5118,SH10118,Sunline Logistics,ORL-DAL,Duplicate invoice,Same invoice number billed again,1960.4
+INV-PAL-5144,SH10144,Palmetto Transport,ORL-MIA,Duplicate invoice,Same invoice number billed again,684.22
+INV-PAL-5008,SH10008,Palmetto Transport,ORL-NSH,Duplicate shipment,Shipment already billed under another invoice number,1247.38
+INV-BLU-5164-R,SH10164,Bluewater Freight,ORL-ATL,Duplicate shipment,Shipment already billed under another invoice number,1026.25
+INV-GAT-5294-R,SH10294,Gator Express,ORL-MIA,Duplicate shipment,Shipment already billed under another invoice number,640.59
+INV-GAT-5198-R,SH10198,Gator Express,ORL-ATL,Duplicate shipment,Shipment already billed under another invoice number,807.04
+INV-PAL-5184,SH10184,Palmetto Transport,ORL-MIA,Duplicate shipment,Shipment already billed under another invoice number,684.22
+INV-PAL-5067,SH10067,Palmetto Transport,ORL-ATL,Fuel over contract,Fuel 208.90 vs allowed 189.31 (29%),19.59
+INV-PAL-5008-R,SH10008,Palmetto Transport,ORL-NSH,Total doesn't add up,Total 1247.38 vs lines 1197.38,50.0
+INV-SUN-5207,SH10207,Sunline Logistics,ORL-ATL,Fuel over contract,Fuel 219.65 vs allowed 199.68 (30%),19.97
+INV-SUN-5074,SH10074,Sunline Logistics,ORL-DAL,Total doesn't add up,Total 2010.40 vs lines 1960.40,50.0
+INV-PAL-5297,SH10297,Palmetto Transport,ORL-CLT,Fuel over contract,Fuel 254.59 vs allowed 230.72 (29%),23.87
+INV-BLU-5200,SH10200,Bluewater Freight,ORL-ATL,Accessorial over approval,Residential billed 190.00 vs approved 95.00,95.0
+INV-GAT-5284,SH10284,Gator Express,ORL-NSH,Accessorial over approval,Residential billed 190.00 vs approved 95.00,95.0
+INV-BLU-5187,SH10187,Bluewater Freight,ORL-MIA,Fuel over contract,Fuel 171.60 vs allowed 145.60 (28%),26.0
+INV-BLU-5256,SH10256,Bluewater Freight,ORL-NSH,Linehaul over quote,Billed 1060.72 vs quoted 910.00,150.72
+INV-GAT-5258,SH10258,Gator Express,ORL-MIA,Unapproved accessorial,Liftgate with no approval on file,75.0
+INV-PAL-5191,SH10191,Palmetto Transport,ORL-NSH,Fuel over contract,Fuel 297.02 vs allowed 269.18 (29%),27.84
+INV-SUN-5002,SH10002,Sunline Logistics,ORL-NSH,Total doesn't add up,Total 1375.32 vs lines 1325.32,50.0
+INV-BLU-5061,SH10061,Bluewater Freight,ORL-DAL,Unapproved accessorial,Residential with no approval on file,95.0
+INV-BLU-5028,SH10028,Bluewater Freight,ORL-DAL,Total doesn't add up,Total 1981.00 vs lines 1931.00,50.0
+INV-BLU-5164,SH10164,Bluewater Freight,ORL-ATL,Linehaul over quote,Billed 684.57 vs quoted 640.00,44.57
+INV-SUN-5080,SH10080,Sunline Logistics,ORL-NSH,Fuel over contract,Fuel 312.31 vs allowed 283.92 (30%),28.39
+INV-SUN-5154,SH10154,Sunline Logistics,ORL-MIA,Accessorial over approval,Residential billed 190.00 vs approved 95.00,95.0
+INV-GAT-5299,SH10299,Gator Express,ORL-CLT,Unapproved accessorial,Liftgate with no approval on file,75.0
+INV-PAL-5007,SH10007,Palmetto Transport,ORL-CLT,Unapproved accessorial,Inside delivery with no approval on file,120.0
+INV-BLU-5219,SH10219,Bluewater Freight,ORL-DAL,Unapproved accessorial,Liftgate with no approval on file,75.0
+INV-SUN-5114,SH10114,Sunline Logistics,ORL-CLT,Linehaul over quote,Billed 920.91 vs quoted 811.20,109.71
+INV-GAT-5091,SH10091,Gator Express,ORL-ATL,Total doesn't add up,Total 888.42 vs lines 788.42,100.0
+INV-PAL-5108,SH10108,Palmetto Transport,ORL-NSH,Total doesn't add up,Total 1322.38 vs lines 1272.38,50.0
+INV-GAT-5022,SH10022,Gator Express,ORL-NSH,Fuel over contract,Fuel 282.46 vs allowed 238.33 (27%),44.13
+INV-PAL-5068,SH10068,Palmetto Transport,ORL-NSH,Unapproved accessorial,Liftgate with no approval on file,75.0
+INV-PAL-5277,SH10277,Palmetto Transport,ORL-MIA,Linehaul over quote,Billed 600.58 vs quoted 530.40,70.18
+INV-PAL-5150,SH10150,Palmetto Transport,ORL-ATL,Fuel over contract,Fuel 221.95 vs allowed 189.31 (29%),32.64
+INV-PAL-5123,SH10123,Palmetto Transport,ORL-DAL,Fuel over contract,Fuel 473.28 vs allowed 428.91 (29%),44.37
+INV-PAL-5122,SH10122,Palmetto Transport,ORL-NSH,Fuel over contract,Fuel 315.59 vs allowed 269.18 (29%),46.41
+INV-GAT-5238,SH10238,Gator Express,ORL-MIA,Unapproved accessorial,Liftgate with no approval on file,75.0
+INV-GAT-5231,SH10231,Gator Express,ORL-MIA,Fuel over contract,Fuel 161.41 vs allowed 136.19 (27%),25.22
+INV-BLU-5182,SH10182,Bluewater Freight,ORL-DAL,Fuel over contract,Fuel 449.50 vs allowed 406.00 (28%),43.5
+INV-PAL-5222,SH10222,Palmetto Transport,ORL-DAL,Fuel over contract,Fuel 502.86 vs allowed 428.91 (29%),73.95
+INV-GAT-5282,SH10282,Gator Express,ORL-DAL,Linehaul over quote,Billed 1503.40 vs quoted 1406.50,96.9
+INV-GAT-5009,SH10009,Gator Express,ORL-NSH,Fuel over contract,Fuel 282.46 vs allowed 238.33 (27%),44.13
+INV-GAT-5049,SH10049,Gator Express,ORL-ATL,Accessorial over approval,Residential billed 190.00 vs approved 95.00,95.0
+INV-GAT-5049,SH10049,Gator Express,ORL-ATL,Total doesn't add up,Total 1028.42 vs lines 978.42,50.0
+INV-SUN-5146,SH10146,Sunline Logistics,ORL-DAL,Linehaul over quote,Billed 1658.60 vs quoted 1508.00,150.6
+INV-PAL-5113,SH10113,Palmetto Transport,ORL-MIA,Linehaul over quote,Billed 570.82 vs quoted 530.40,40.42
+INV-SUN-5085,SH10085,Sunline Logistics,ORL-DAL,Fuel over contract,Fuel 497.64 vs allowed 452.40 (30%),45.24
+INV-GAT-5198,SH10198,Gator Express,ORL-ATL,Fuel over contract,Fuel 186.24 vs allowed 167.62 (27%),18.62
+INV-GAT-5065,SH10065,Gator Express,ORL-ATL,Linehaul over quote,Billed 663.47 vs quoted 620.80,42.67
+INV-SUN-5126,SH10126,Sunline Logistics,ORL-NSH,Linehaul over quote,Billed 1103.10 vs quoted 946.40,156.7
+INV-BLU-5209,SH10209,Bluewater Freight,ORL-DAL,Linehaul over quote,Billed 1684.49 vs quoted 1450.00,234.49
+INV-GAT-5117,SH10117,Gator Express,ORL-NSH,Accessorial over approval,Liftgate billed 150.00 vs approved 75.00,75.0
+INV-SUN-5053,SH10053,Sunline Logistics,ORL-MIA,Unapproved accessorial,Inside delivery with no approval on file,120.0
+INV-GAT-5070,SH10070,Gator Express,ORL-MIA,Fuel over contract,Fuel 161.41 vs allowed 136.19 (27%),25.22
+INV-BLU-5005,SH10005,Bluewater Freight,ORL-NSH,Accessorial over approval,Detention billed 300.00 vs approved 150.00,150.0
+INV-SUN-5128,SH10128,Sunline Logistics,ORL-DAL,Accessorial over approval,Detention billed 300.00 vs approved 150.00,150.0
+INV-BLU-5033,SH10033,Bluewater Freight,ORL-DAL,Linehaul over quote,Billed 1569.47 vs quoted 1450.00,119.47
+INV-GAT-5212,SH10212,Gator Express,ORL-CLT,Linehaul over quote,Billed 814.17 vs quoted 756.60,57.57
+INV-SUN-5213,SH10213,Sunline Logistics,ORL-NSH,Linehaul over quote,Billed 1060.35 vs quoted 946.40,113.95
+INV-BLU-5274,SH10274,Bluewater Freight,ORL-ATL,Total doesn't add up,Total 869.20 vs lines 819.20,50.0
+INV-SUN-5290,SH10290,Sunline Logistics,ORL-CLT,Accessorial over approval,Liftgate billed 150.00 vs approved 75.00,75.0
+INV-GAT-5267,SH10267,Gator Express,ORL-CLT,Fuel over contract,Fuel 226.98 vs allowed 204.28 (27%),22.7
+INV-GAT-5267,SH10267,Gator Express,ORL-CLT,Total doesn't add up,Total 1108.58 vs lines 1058.58,50.0
+INV-SUN-5103,SH10103,Sunline Logistics,ORL-CLT,Accessorial over approval,Detention billed 300.00 vs approved 150.00,150.0
+INV-PAL-5163,SH10163,Palmetto Transport,ORL-DAL,Accessorial over approval,Residential billed 190.00 vs approved 95.00,95.0
+INV-GAT-5276,SH10276,Gator Express,ORL-NSH,Fuel over contract,Fuel 264.81 vs allowed 238.33 (27%),26.48
+INV-BLU-5197,SH10197,Bluewater Freight,ORL-ATL,Total doesn't add up,Total 869.20 vs lines 819.20,50.0
+INV-SUN-5111,SH10111,Sunline Logistics,ORL-ATL,Linehaul over quote,Billed 744.40 vs quoted 665.60,78.8
+INV-PAL-5183,SH10183,Palmetto Transport,ORL-CLT,Linehaul over quote,Billed 870.86 vs quoted 795.60,75.26
+INV-BLU-5159,SH10159,Bluewater Freight,ORL-DAL,Linehaul over quote,Billed 1593.60 vs quoted 1450.00,143.6
+INV-SUN-5188,SH10188,Sunline Logistics,ORL-NSH,Unapproved accessorial,Residential with no approval on file,95.0
+INV-BLU-5021,SH10021,Bluewater Freight,ORL-NSH,Fuel over contract,Fuel 282.10 vs allowed 254.80 (28%),27.3
+INV-GAT-5180,SH10180,Gator Express,ORL-NSH,Fuel over contract,Fuel 264.81 vs allowed 238.33 (27%),26.48
+INV-PAL-5109,SH10109,Palmetto Transport,ORL-DAL,Linehaul over quote,Billed 1594.41 vs quoted 1479.00,115.41
+INV-BLU-5020,SH10020,Bluewater Freight,ORL-NSH,Unapproved accessorial,Residential with no approval on file,95.0
+INV-GAT-5283,SH10283,Gator Express,ORL-MIA,Fuel over contract,Fuel 151.32 vs allowed 136.19 (27%),15.13
+INV-GAT-5082,SH10082,Gator Express,ORL-DAL,Linehaul over quote,Billed 1564.40 vs quoted 1406.50,157.9
+INV-GAT-5193,SH10193,Gator Express,ORL-CLT,Accessorial over approval,Liftgate billed 150.00 vs approved 75.00,75.0

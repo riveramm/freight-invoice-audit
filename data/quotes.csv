@@ -1,0 +1,21 @@
+carrier,lane,quoted_linehaul,quoted_fuel_pct
+Bluewater Freight,ORL-ATL,640.0,0.28
+Bluewater Freight,ORL-MIA,520.0,0.28
+Bluewater Freight,ORL-CLT,780.0,0.28
+Bluewater Freight,ORL-DAL,1450.0,0.28
+Bluewater Freight,ORL-NSH,910.0,0.28
+Sunline Logistics,ORL-ATL,665.6,0.3
+Sunline Logistics,ORL-MIA,540.8,0.3
+Sunline Logistics,ORL-CLT,811.2,0.3
+Sunline Logistics,ORL-DAL,1508.0,0.3
+Sunline Logistics,ORL-NSH,946.4,0.3
+Gator Express,ORL-ATL,620.8,0.27
+Gator Express,ORL-MIA,504.4,0.27
+Gator Express,ORL-CLT,756.6,0.27
+Gator Express,ORL-DAL,1406.5,0.27
+Gator Express,ORL-NSH,882.7,0.27
+Palmetto Transport,ORL-ATL,652.8,0.29
+Palmetto Transport,ORL-MIA,530.4,0.29
+Palmetto Transport,ORL-CLT,795.6,0.29
+Palmetto Transport,ORL-DAL,1479.0,0.29
+Palmetto Transport,ORL-NSH,928.2,0.29
